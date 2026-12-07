@@ -3,12 +3,12 @@
 > Pin to-dos and ideas straight onto the desktop, always in sight. No installer, no sign-up, all data stays on your PC.
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)
-![Version](https://img.shields.io/badge/version-v1.1.34-E8B33A?style=flat-square)
+![Version](https://img.shields.io/badge/version-v1.5.9-E8B33A?style=flat-square)
 ![Portable](https://img.shields.io/badge/portable-unzip%20and%20run-4C9A6A?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-free%20to%20use%20%2F%20no%20mods%20or%20piracy-4C9A6A?style=flat-square)
 ![Data](https://img.shields.io/badge/data-local%20only-6E675C?style=flat-square)
 
-**[⬇ Download v1.1.34](https://github.com/getstickynote/getstickynote.github.io/releases/download/v1.1.34/StickyNote-v1.1.34-win64.zip)** ・ [Website](https://getstickynote.github.io/en.html) ・ [FAQ](#faq) ・ [中文说明](README.md)
+**[⬇ Download v1.5.9](https://github.com/getstickynote/getstickynote.github.io/releases/download/v1.5.9/StickyNote-v1.5.9-win64.zip)** ・ [Website](https://getstickynote.github.io/en.html) ・ [FAQ](#faq) ・ [中文说明](README.md)
 
 ---
 
@@ -18,14 +18,14 @@ Every version lives on the [Releases](https://github.com/getstickynote/getsticky
 
 | | |
 | --- | --- |
-| Latest version | **v1.1.34** (2026-12-03) |
-| Package | `StickyNote-v1.1.34-win64.zip` (about 44 MB) |
+| Latest version | **v1.5.9** (2026-12-07) |
+| Package | `StickyNote-v1.5.9-win64.zip` (about 44 MB) |
 | System | Windows 10 / 11, 64-bit |
 | Install | Portable — unzip and run, no installer, no admin rights |
 
 ### Three steps
 
-1. Download `StickyNote-v1.1.34-win64.zip` and **unzip it into an empty folder** (for example `D:\StickyNote`);
+1. Download `StickyNote-v1.5.9-win64.zip` and **unzip it into an empty folder** (for example `D:\StickyNote`);
 2. Double-click `StickyNote.exe` — the sample notes appear on your desktop;
 3. From then on everything lives in the **note icon in the notification area**: right-click for the menu, double-click to show all notes.
 
@@ -96,7 +96,8 @@ Released versions only — no change-by-change notes. To upgrade, unzip over the
 
 | Version | Date | Status |
 | --- | --- | --- |
-| v1.1.34 | 2026-12-03 | Current |
+| v1.5.9 | 2026-12-07 | Current |
+| v1.1.34 | 2026-12-03 | Older version, available in Releases |
 | v1.1.0 | 2026-11-25 | Older version, available in Releases |
 | v1.0.2 | 2026-11-17 | Previous, still on Releases |
 | v1.0.1 | 2026-11-17 | Previous, still on Releases |
